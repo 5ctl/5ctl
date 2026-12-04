@@ -2,7 +2,7 @@
 <body>
 <p align="center">
 <br>
-ׁ༷ׅᡕᠵデྀིྀᡁ᠊╾━       <a href="https://frail.bio/ya">♡݂྇</a>
+ׁ༷ׅᡕᠵデྀིྀᡁ᠊╾━　　<a href="https://frail.bio/ya">♡</a>
 <p align="center">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ihyzlrdcho4bdfmuzbycyes4gi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
   </a>
